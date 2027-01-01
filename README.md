@@ -2,7 +2,7 @@
 
 Windows desktop personalization with taskbar transparency, auto-hide and local video wallpapers. The app supports **English and Korean**, saves settings locally, and includes two original CC0 scenes: Aurora Flow and Ocean Drift.
 
-[Source](https://github.com/bomtobe-hgkim/Glasscape) · [Privacy policy](PRIVACY.md) · [Support](SUPPORT.md) · [Security reports](SECURITY.md) · [Publication review](SECURITY_REVIEW.md) · [License scope](LICENSE.md)
+[Source](https://github.com/rlagusrl9922/Glasscape) · [Privacy policy](PRIVACY.md) · [Support](SUPPORT.md) · [Security reports](SECURITY.md) · [Publication review](SECURITY_REVIEW.md) · [License scope](LICENSE.md)
 
 Support / 고객지원: **bomtobe.sw@gmail.com**
 
